@@ -3,7 +3,7 @@ import javax.swing.*;
 void main() {
 
 
-    byte idade = 11;
+    byte idade = 18;
 
 
     if (idade <= 10)
@@ -11,6 +11,8 @@ void main() {
     else if  (idade <= 17) {
         System.out.println("Adolescente");
 
+    }else {
+        System.out.println("Adulto");
     }
 
 }
